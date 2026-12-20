@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-19T23:10:42Z",
+ "updated": "2026-12-20T01:59:37Z",
  "source": "Yahoo / Stooq / Coinbase / Alpha Vantage (equivalentes ao Investing.com)",
  "data": {
   "btc": {
-   "c": 47109.23,
-   "d": 1412.58,
-   "dp": 3.09,
-   "pc": 45696.65,
-   "asof": "2026-12-19T23:10:42Z",
+   "c": 46964.99,
+   "d": -11.35,
+   "dp": -0.02,
+   "pc": 46976.34,
+   "asof": "2026-12-20T01:59:37Z",
    "symbol": "BTC-USD",
    "via": "coinbase",
-   "fetched": "2026-12-19T23:10:42Z"
+   "fetched": "2026-12-20T01:59:37Z"
   },
   "wti": {
    "c": 83.33,
@@ -33,14 +33,14 @@
    "via": "alphavantage"
   },
   "gold": {
-   "c": 3633.57,
-   "d": 2.92,
-   "dp": 0.08,
-   "pc": 3630.65,
-   "asof": "2026-12-19T23:10:37Z",
+   "c": 3633.28,
+   "d": 0.68,
+   "dp": 0.02,
+   "pc": 3632.6,
+   "asof": "2026-12-20T01:59:32Z",
    "symbol": "GC=F",
    "via": "coinbase-paxg",
-   "fetched": "2026-12-19T23:10:37Z"
+   "fetched": "2026-12-20T01:59:32Z"
   }
  }
 }
